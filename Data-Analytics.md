@@ -21,4 +21,21 @@ There are some major players in the market:
 R, Python, Qlik View, Power BI, Spark, tableau, fusioncharts, highcharts, datawrapper
 > ![Reporting](https://www.google.co.in/url?sa=i&rct=j&q=&esrc=s&source=imgres&cd=&ved=0ahUKEwiSieGb47TXAhUU2o8KHT6fBWQQjRwIBw&url=http%3A%2F%2Fwww.clearpeaks.com%2Fblog%2Fbig-data%2Fbig-data-ecosystem-spark-and-tableau&psig=AOvVaw0RduqnsX9o8CyJgAynXl8O&ust=1510429692122385)
 
+## Why R?
+1. R is both `Programming Language and Statistical Language`. Apart from being used as a statistical language, it can  also be used a programming language for analytical purpose.
+2. `Data Analysis` and `Visualization`. Apart from being one of the most dominant analytics tools, R also is one of the most popular tools used for `Data Visualization`.
+3. Simple and easy to learn.
+4. Free and Open source. R is an example of FLOSS (Fee/Libre and Open Source Software), which means one can freely distribute copies of this software, read it's source code, modify it, etc.
+
+### Data Visualization in R
+Data Visualization helps the organization unleash the power of their own valuable assets, their `Data` and their `People`.
+In respect of Data Visualization in R, you can create 6 different kind of plots with the data that you have.
+
+1. Pie Chart
+2. Bar Chart
+3. Box Plot
+4. Histogram
+5. Line Graph
+6. Scatter Plot
+
 
