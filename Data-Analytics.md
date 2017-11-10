@@ -38,4 +38,25 @@ In respect of Data Visualization in R, you can create 6 different kind of plots 
 5. Line Graph
 6. Scatter Plot
 
+### Pie Chart
+Pie Charts are best to use when you are trying to compare parts of a whole.
+
+     `vtr = c(14, 28, 11, 30, 17)`
+     `name <- c("RnD","Sales","Marketing","Support","Finance")`
+     `pie(vtr,name, col = rainbow(length(vtr)))`
+
+### Bar Chart
+Bar Graphs are used to compare things between different groups or to track changes over time.
+
+     `vtr = c(14, 28, 11, 30, 17)`
+     `barplot(vtr)`
+
+### BoxPlot
+Box plots are used summarize data from multiple sources and display the results in a single graph.
+
+     `boxplot(mpg ~ cyl, data = mtcars, xlab = "# of Cylinders", ylab = "Miles per Gallon", main = "Mileage Data", col=c("Red","Green","Blue"))`
+
+### Histogram
+Histograms are used to plot the frequency of score occurrences in a continuous data set that has been divided into classes, called `bins`.
+
 
