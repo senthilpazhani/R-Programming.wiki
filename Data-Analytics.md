@@ -19,6 +19,6 @@ This results of this `analysis` may not be always understandable by someone who 
 ### How to achieve Data Visualization?
 There are some major players in the market: 
 R, Python, Qlik View, Power BI, Spark, tableau, fusioncharts, highcharts, datawrapper
-![Reporting](https://www.google.co.in/url?sa=i&rct=j&q=&esrc=s&source=imgres&cd=&ved=0ahUKEwiSieGb47TXAhUU2o8KHT6fBWQQjRwIBw&url=http%3A%2F%2Fwww.clearpeaks.com%2Fblog%2Fbig-data%2Fbig-data-ecosystem-spark-and-tableau&psig=AOvVaw0RduqnsX9o8CyJgAynXl8O&ust=1510429692122385)
+> ![Reporting](https://www.google.co.in/url?sa=i&rct=j&q=&esrc=s&source=imgres&cd=&ved=0ahUKEwiSieGb47TXAhUU2o8KHT6fBWQQjRwIBw&url=http%3A%2F%2Fwww.clearpeaks.com%2Fblog%2Fbig-data%2Fbig-data-ecosystem-spark-and-tableau&psig=AOvVaw0RduqnsX9o8CyJgAynXl8O&ust=1510429692122385)
 
 
