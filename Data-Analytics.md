@@ -59,4 +59,21 @@ Box plots are used summarize data from multiple sources and display the results 
 ### Histogram
 Histograms are used to plot the frequency of score occurrences in a continuous data set that has been divided into classes, called `bins`.
 
+     `vtr1 = c(12,44,6,88,2,34,66,8,44,25,75)`
+     `hist(vtr1, col="blue",border="yellow")`
+
+### Line Graph
+Line Graphs are used to track changes over short and long periods of time.
+
+     `vtr1 = c(12,44,6,88,2,34,66,8,44,25,75)`
+     `plot(vtr1, type ="o")`
+     `plot(vtr1, type ="l")`
+
+### Scatter Plot
+Scatter Plots show how much one variable is affected by other.
+
+     `vtr1 = c(12,44,6,88,2,34,66,8,44,25,75)`
+     `vtr2 = c(34,66,8,44,25,75,12,44,6,88,2)`
+     `plot(vtr1,vtr2)`
+
 
