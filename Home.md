@@ -1,7 +1,7 @@
 ANOVA
 https://en.wikipedia.org/wiki/Analysis_of_variance
 
-List of the most useful R commands, Personality Project, http://www.personality-project/r/r.commands.html
+List of the most useful R commands, Personality Project, http://www.personality-project.com/r/r.commands.html
 
 Advanced R, Hadley Wickham, http://adv-r.had.co.nz/
 
